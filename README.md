@@ -1,45 +1,97 @@
-# NETTO.DEV — Portfólio pessoal
+# ⚔️ NETTO.DEV — Meu Portfólio
 
-Site de portfólio com identidade original inspirada na estética de Bleach: preto, laranja, espada abstrata, referências discretas a evolução e energia espiritual. Criado com HTML, CSS e JavaScript puros, sem bibliotecas obrigatórias.
+**Meu código. Meu caminho.**
 
-## Como testar no VS Code
+Olá! Sou **José Edson de Lucena Cisneiros Netto**, estudante de Análise e Desenvolvimento de Sistemas (ADS) na UNINASSAU, com foco em construir uma carreira em **Desenvolvimento Back-end**.
 
-1. Abra a pasta `portfolio-netto` no VS Code.
-2. Abra `index.html` no navegador (ou use a extensão Live Server, opcional).
-3. Teste o filtro de projetos e os botões "Testar demonstração".
+Este repositório contém meu portfólio pessoal, criado para apresentar meus projetos acadêmicos, exercícios de programação e minha evolução como desenvolvedor.
 
-## Como personalizar
+---
 
-- **Nome e textos**: edite `index.html` (busque `José Edson`, `Meu código`, `Sobre mim`).
-- **Cores**: edite o bloco `:root` do `style.css`. Cor principal: `--orange:#ff7b26`.
-- **Cartões de projetos**: estão dentro de `<div class="projects-grid" ...>` em `index.html`.
-- **Lógica das demonstrações**: está no objeto `demos` de `script.js`.
-- **Links**: atualize os URLs do GitHub e LinkedIn em `index.html` se necessário.
-- **Foto pessoal**: opcional; pode adicionar uma imagem sua na seção `#sobre`, mas evite colocar dados sensíveis.
+## 📖 Sobre o projeto
 
-### Como adicionar um novo mini projeto
+O **NETTO.DEV** é um portfólio desenvolvido com HTML, CSS e JavaScript, reunindo atividades práticas que desenvolvi durante meus estudos.
 
-1. Copie um `<article class="project-card" ...>` da seção de projetos em `index.html`.
-2. Troque o título, a descrição e as tags.
-3. Se o código estiver público, substitua o botão de demonstração por um link `<a class="card-link" href="https://github.com/..." target="_blank" rel="noopener noreferrer">Ver código no GitHub ↗</a>`.
-4. Se quiser uma demonstração, crie uma nova entrada no objeto `demos` em `script.js` e use `<button class="card-link" data-demo="nome-da-demo">Testar demonstração ↗</button>`.
-5. Mantenha `data-tech="javascript"` ou `data-tech="java"` para os filtros funcionarem.
+O principal objetivo é compartilhar meus conhecimentos, demonstrar minhas habilidades e registrar meu progresso na programação.
 
-**Atenção:** os exercícios de JavaScript descritos no portfólio foram baseados nas atividades do usuário durante os estudos, mas seus códigos ainda precisam ser publicados em repositórios separados ou em um repositório de mini projetos. Apenas o repositório `Trabalho-de-POO` possui link para código público atualmente.
+A identidade visual foi inspirada na estética de *Bleach*, utilizando tons de preto e laranja, elementos de espada e referências à evolução constante.
 
-## Como publicar no GitHub Pages (site separado do README do perfil)
+## ✨ Funcionalidades
 
-1. Crie no GitHub um repositório público chamado **`portfolio-netto`**.
-2. Abra o repositório e use **Add file → Upload files** para enviar `index.html`, `style.css`, `script.js` e a pasta `assets/` com o ícone. Faça o commit.
-3. Abra **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**, selecione `main` e `/(root)` e clique **Save**.
-5. Após a publicação aparecer como concluída, o endereço esperado será **`https://nettocisneiros.github.io/portfolio-netto/`** (endereço esperado, ainda não publicado).
-6. Adicione o endereço do site à seção de contato do GitHub, ao LinkedIn e ao currículo.
+- **Apresentação pessoal:** informações sobre minha formação, interesses e objetivos profissionais.
+- **Projetos acadêmicos:** atividades desenvolvidas durante meus estudos.
+- **Filtros por linguagem:** organização dos projetos em JavaScript e Java.
+- **Demonstrações interativas:** possibilidade de testar exercícios diretamente no site.
+- **Design responsivo:** interface adaptada para computadores e dispositivos móveis.
+- **Contato:** acesso aos meus perfis profissionais.
 
-Documentação oficial: https://docs.github.com/pt/pages/getting-started-with-github-pages/creating-a-github-pages-site
+## 🧩 Projetos disponíveis
 
-## Avisos
+| Projeto | Linguagem | Conceitos |
+|---|---|---|
+| FizzBuzz | JavaScript | Condicionais e operadores |
+| Média escolar | JavaScript | Arrays, funções e laços |
+| Radar de velocidade | JavaScript | Condicionais e Math.floor() |
+| Maior número | JavaScript | Funções e comparações |
+| Propriedades string | JavaScript | Objetos, for...in e typeof |
+| Troca de valores | JavaScript | Variáveis e atribuição |
+| Par ou ímpar | JavaScript | Operador módulo |
+| Trabalho de POO | Java | Classes e orientação a objetos |
 
-- Não publique CPF, documentos pessoais, senhas ou dados privados em repositórios.
-- GitHub Pages é adequado para HTML/CSS/JS estáticos. Para APIs Node.js com servidor real, será necessário outro serviço de hospedagem.
-- A arte do site é CSS e SVG original, inspirada em estética de anime, sem usar imagens oficiais de Bleach.
+O projeto **Trabalho de POO** possui código público disponível no [GitHub](https://github.com/NettoCisneiros/Trabalho-de-POO).
+
+Os exercícios de JavaScript possuem demonstrações interativas no portfólio. Seus arquivos originais ainda estão sendo organizados para publicação.
+
+## 🖱️ Como utilizar o portfólio
+
+1. Acesse o site quando estiver publicado pelo GitHub Pages.
+2. Navegue pelas seções **Início, Sobre, Projetos e Contato**.
+3. Na seção Projetos, utilize os filtros para escolher uma linguagem.
+4. Clique em **Testar demonstração** para experimentar os exercícios em JavaScript.
+5. Informe os valores solicitados e clique em **Executar** para visualizar o resultado.
+6. Nos projetos com código público, utilize o link para acessar o repositório correspondente.
+
+As demonstrações foram desenvolvidas para fins educacionais, permitindo visualizar o funcionamento dos conceitos utilizados.
+
+## 🛠️ Tecnologias utilizadas
+
+**HTML5:** estrutura e organização dos elementos do site.
+
+**CSS3:** estilização, responsividade e identidade visual.
+
+**JavaScript:** implementação da interatividade, filtros e demonstrações dos exercícios.
+
+O site foi desenvolvido sem a necessidade de frameworks.
+
+## 💻 Como executar localmente
+
+Para executar o portfólio em seu computador:
+
+1. Acesse o repositório e selecione **Code → Download ZIP**, ou clone o projeto.
+2. Extraia os arquivos, caso tenha baixado o ZIP.
+3. Abra a pasta no VS Code.
+4. Abra o arquivo `index.html` no navegador ou utilize a extensão Live Server.
+
+## 🚀 Sobre o desenvolvedor
+
+Sou estudante do 4º período de Análise e Desenvolvimento de Sistemas na UNINASSAU.
+
+Tenho maior familiaridade com **JavaScript, HTML e CSS**, além de conhecimentos básicos em **Java, React e JSON**.
+
+Também possuo certificação em JavaScript de 40 horas pelo Curso em Vídeo.
+
+Meu principal interesse está no desenvolvimento Back-end, área na qual busco aprofundar meus conhecimentos em APIs, bancos de dados e desenvolvimento de aplicações.
+
+Atualmente, procuro minha primeira oportunidade de estágio em desenvolvimento de software.
+
+## 🔗 Contato
+
+**GitHub:** [NettoCisneiros](https://github.com/NettoCisneiros)
+
+**LinkedIn:** [José Edson Cisneiros Netto](https://www.linkedin.com/in/josedsoncisneiros)
+
+---
+
+### ⚔️ CODE • LEARN • EVOLVE
+
+*Cada projeto é uma etapa do meu aprendizado.*
