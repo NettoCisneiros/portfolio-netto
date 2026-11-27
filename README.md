@@ -72,6 +72,10 @@ Para executar o portfólio em seu computador:
 3. Abra a pasta no VS Code.
 4. Abra o arquivo `index.html` no navegador ou utilize a extensão Live Server.
 
+## 🌐 Acesse meu portfólio
+
+🚀 [Clique aqui para acessar o NETTO.DEV](https://nettocisneiros.github.io/portfolio-netto/)
+
 ## 🚀 Sobre o desenvolvedor
 
 Sou estudante do 4º período de Análise e Desenvolvimento de Sistemas na UNINASSAU.
