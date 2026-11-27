@@ -42,6 +42,11 @@ O projeto **Trabalho de POO** possui código público disponível no [GitHub](ht
 
 Os exercícios de JavaScript possuem demonstrações interativas no portfólio. Seus arquivos originais ainda estão sendo organizados para publicação.
 
+## 🌐 Acesse meu portfólio
+
+🚀 [Clique aqui para acessar o NETTO.DEV](https://nettocisneiros.github.io/portfolio-netto/)
+
+
 ## 🖱️ Como utilizar o portfólio
 
 1. Acesse o site quando estiver publicado pelo GitHub Pages.
@@ -72,9 +77,6 @@ Para executar o portfólio em seu computador:
 3. Abra a pasta no VS Code.
 4. Abra o arquivo `index.html` no navegador ou utilize a extensão Live Server.
 
-## 🌐 Acesse meu portfólio
-
-🚀 [Clique aqui para acessar o NETTO.DEV](https://nettocisneiros.github.io/portfolio-netto/)
 
 ## 🚀 Sobre o desenvolvedor
 
