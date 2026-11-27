@@ -1,0 +1,14 @@
+PORTFÓLIO NETTO.DEV
+===================
+
+1. EXTRAIA todos os arquivos do ZIP para uma pasta.
+2. Abra index.html no navegador para ver a página.
+3. Para editar, abra a pasta no VS Code.
+4. Personalize: index.html (textos/projetos), style.css (cores), script.js (demos).
+5. Ao publicar no GitHub, envie todos os arquivos, incluindo a pasta assets.
+6. Ative GitHub Pages em Settings > Pages, main / (root).
+
+Repositório sugerido: portfolio-netto
+Endereço esperado depois de publicar: https://nettocisneiros.github.io/portfolio-netto/
+
+Leia o README.md para instruções detalhadas.
