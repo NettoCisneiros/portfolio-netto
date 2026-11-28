@@ -39,7 +39,7 @@ document.querySelectorAll('.filter').forEach(button => {
   });
 });
 
-// ======= CÓDIGOS ORIGINAIS (apenas exibidos, nunca executados) =======
+// ======= CÓDIGOS DOS EXERCICIOS (apenas exibidos, nunca executados) =======
 const sources = {
   "fizzbuzz": {
     "filename": "fizzBuzz.js",
